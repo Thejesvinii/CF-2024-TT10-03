@@ -15,8 +15,9 @@ project:
 
   # List of Verilog source files in ./src directory
   source_files:
-    - "tt_um_thejesvinii_axi.v"
     - "axi.v"
+    - "tt_um_thejesvinii_axi.v"
+    
 
 # The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
 pinout:
